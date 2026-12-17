@@ -20,3 +20,5 @@ print(lista)      #ej sin invertir
 lista = [1, 2, 3, 4, 5]
 lista.reverse()
 print(lista)  
+
+# Martu: Excelentes ambas soluciones!

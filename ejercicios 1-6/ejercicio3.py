@@ -18,3 +18,6 @@ if elemento in lista:
     print(lista[lista.index(elemento):])
 else:
     print("El elemento no está en la lista")
+
+# Martu: Genial!! Si quisieras optimizar el código, podrías guardar en una variable el "elemento in lista", y usar esa variable para el 
+# print y para el if :). 
