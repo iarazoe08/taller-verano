@@ -15,3 +15,5 @@ print(texto.split(","))  # Resultado: ['1', '2', '3', '4', '5']
 
 # Aclaración: split() devuelve una lista de cadenas (strings), por eso aparecen
 # con comillas ('1' y no 1). 
+
+# Martu: Perfecto!
