@@ -21,3 +21,5 @@ print(cadena.isupper())
 # Devuelve True cuando hay al menos una letra y todas las letras están en mayúsculas.
 # Devuelve False cuando hay alguna letra en minúscula.
 # Devuelve False cuando no hay ninguna letra (por ejemplo, si solo hay números o espacios).
+
+# Martu: Genial!
