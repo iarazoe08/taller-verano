@@ -16,7 +16,7 @@ print(lista_invertida)
 print(lista)      #ej sin invertir      
 
 # Opción 2: método reverse()
-# reverse() invierte la lista directamente "en el lugar" (modifica la lista original).
+# reverse() invierte la lista directamente "en el lugar" (modifica la lista original)..
 lista = [1, 2, 3, 4, 5]
 lista.reverse()
 print(lista)  
