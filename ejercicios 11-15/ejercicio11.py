@@ -6,3 +6,5 @@ lista = [10, 20, 30, 40, 50]
 N = 3
 
 print(lista[N:] + lista[:N])  
+
+# Martu: Bien!!

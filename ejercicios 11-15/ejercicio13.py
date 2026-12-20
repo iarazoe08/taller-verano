@@ -11,4 +11,8 @@ cond3 = cadena[3] != cadena[4] and cadena[3] != cadena[5] and cadena[4] != caden
 
 print(cond1 and cond2 and cond3)
 
-#Usé and porque la consigna dice que las condiciones se tienen que cumplir al mismo tiempo. El and me da True solo cuando las dos (o las tres) condiciones son verdaderas; si una es falsa, ya da False. Por eso junté todo así: cond1 and cond2 and cond3.
+#Usé and porque la consigna dice que las condiciones se tienen que cumplir al mismo tiempo. El and me da True 
+# solo cuando las dos (o las tres) condiciones son verdaderas; si una es falsa, ya da False. Por eso junté 
+# todo así: cond1 and cond2 and cond3.
+
+# Martu: Muy bien!!! Poner todas las condiciones en una sola línea con and es correcto.

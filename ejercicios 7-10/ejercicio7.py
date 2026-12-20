@@ -6,3 +6,5 @@ if len(lista) > 1:
     lista = lista[1:] + [lista[0]]
 
 print(lista)
+
+# Martu: Excelente!
