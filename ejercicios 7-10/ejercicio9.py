@@ -3,3 +3,5 @@ palabra = "Python"
 
 if len(palabra) >= 6:
     print("Longitud válida")
+
+# Martu: Muy bien!

@@ -15,7 +15,7 @@ mapa = {
 }
 
 pos_actual = (0, 0)
-mov_x, mov_y = 1, 0  # desplazamiento
+mov_x, mov_y = 0, 0  # desplazamiento
 
 pos_destino = (pos_actual[0] + mov_x, pos_actual[1] + mov_y)
 print("Destino:", pos_destino)
@@ -26,3 +26,5 @@ print("Pertenece a la zona explorada:", esta_explorada)
 # Se usa "and": si no está explorada, no revisa el contenido y no da error
 se_puede_mover = esta_explorada and mapa[pos_destino] != "obstaculo"
 print("Es posible desplazarse:", se_puede_mover)
+
+# Martu: Excelente!!!

@@ -17,3 +17,5 @@ una_sola = total - ambas  # las que participaron en una sola
 print("En total:", total)
 print("En ambas:", ambas)
 print("En una sola:", una_sola)
+
+# Martu: Muy bien!!

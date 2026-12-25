@@ -3,7 +3,7 @@
 # A partir de la cadena cifrada, reconstruir la cadena original.
 # Debe funcionar tanto para cadenas de longitud par como impar.
 
-cadena = "ABCDEFG"
+cadena = "holaa"
 
 # Cifrar: posiciones pares  y luego impares 
 cifrada = cadena[::2] + cadena[1::2]
@@ -22,3 +22,5 @@ if len(pares) > len(impares):
     original += pares[-1]
 
 print(original)  
+
+# Martu: Muy bien!!
