@@ -25,4 +25,4 @@ while adivino == False:
     else:
         print("El número secreto es menor.")
 
-    
+# Martu: Perfecto!

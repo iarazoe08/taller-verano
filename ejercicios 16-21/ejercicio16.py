@@ -12,3 +12,5 @@ for palabra in palabras:
     resultado[palabra] = len(palabra)  
 
 print(resultado)
+
+# Martu: Excelente!

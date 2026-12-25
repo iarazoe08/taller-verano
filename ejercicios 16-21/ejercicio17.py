@@ -12,3 +12,5 @@ for i in range(1, len(mediciones)):  # empiezo en 1 para poder comparar con la a
     diferencias.append(diferencia)
 
 print(diferencias)
+
+# Martu: Genial!!
