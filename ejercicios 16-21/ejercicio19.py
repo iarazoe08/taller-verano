@@ -1,28 +1,22 @@
-# 18. Descarga de una batería
-# Enunciado:
-# El programa genera un número secreto entre 1 y 100.
-# El usuario debe intentar adivinarlo ingresando números.
-# Después de cada intento, el programa debe indicar si el número secreto es mayor o menor
-# que el ingresado.
-# Cuando el usuario acierta, debe felicitarlo e imprimir la cantidad de intentos realizados.
+# 19. Dado un número entero positivo, realizar repetidamente:
+# - Si es par, dividirlo por 2.
+# - Si es impar, multiplicarlo por 3 y sumarle 1.
+# - Terminar cuando el número llegue a 1.
+# Imprimir los valores obtenidos y la cantidad de operaciones.
 
-import random  
+n = 6
+operaciones = 0
+secuencia = str(n)
 
-nume = random.randint(1, 100)  
-intentos = 0
-adivino = False
-
-while adivino == False:
-    intento = int(input("Adiviná el número (1 a 100): "))
-    intentos += 1
-
-    if intento == nume:
-        print("¡Felicitaciones! Adivinaste.")
-        print("Cantidad de intentos:", intentos)
-        adivino = True
-    elif intento < nume:
-        print("El número secreto es mayor.")
+while n != 1:
+    if n % 2 == 0:
+        n = n // 2
     else:
-        print("El número secreto es menor.")
+        n = n * 3 + 1
+    secuencia = secuencia + " -> " + str(n)
+    operaciones += 1
 
-# Martu: Perfecto!
+print(secuencia)
+print("Cantidad de operaciones:", operaciones)
+
+#ME DI CUENTA QUEE NO LO SUBI, MIL DISCULPAS
