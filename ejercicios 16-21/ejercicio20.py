@@ -42,3 +42,5 @@ else:
         print("Triángulo escaleno")     
 
 #asi?
+
+# Martu: Excelente!!! :)
