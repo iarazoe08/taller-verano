@@ -15,5 +15,7 @@ def segunda_aparicion(c1, c2):
         i = i + 1
     return None
 
-print(segunda_aparicion("Esto es una estatua", "st"))
+print(segunda_aparicion("Esto es una estatua", "es"))
 print(segunda_aparicion("Esto es una estatua", "una"))
+
+# Martu: Impecable! :)

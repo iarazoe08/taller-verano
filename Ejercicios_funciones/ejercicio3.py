@@ -20,4 +20,7 @@ def mas_cercano(conjunto, numero):
     return cercano
 
 
-print(mas_cercano({4, 6, 12, 15, 22}, 9))
+print(mas_cercano({4, 6, 12, 15, 22}, 1111))
+
+# Martu: Muy bien!! Yo creo que podrías usar abs() para simplificar el cálculo de la diferencia y también definir las variables
+# cercano y menor_dif antes del bucle para simplificar el código... :)

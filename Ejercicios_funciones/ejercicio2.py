@@ -13,4 +13,6 @@ def puntos_al_comienzo(cadena):
         i = i + 1
     return contador
 
-print(puntos_al_comienzo(".....casa"))
+print(puntos_al_comienzo("..casa."))
+
+# Martu: Muy bien!!

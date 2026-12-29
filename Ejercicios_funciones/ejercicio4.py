@@ -11,3 +11,6 @@ def formato_correcto(cadena):
     return nueva
 
 print(formato_correcto("esto es ejemplo"))
+
+# Martu: Genial! Como TODO extra, podrías manejar casos en los que la caden está vacía o tiene más de
+# un punto final!!

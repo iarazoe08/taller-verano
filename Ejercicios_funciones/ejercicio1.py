@@ -16,4 +16,6 @@ def de_a_dos(cadena):
             lista[-1] = lista[-1] + "_"
     return lista
 
-print(de_a_dos("Un ejemplar"))
+print(de_a_dos("Un ejemplarr"))
+
+# Martu: Excelente!!
