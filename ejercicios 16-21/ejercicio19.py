@@ -20,3 +20,5 @@ print(secuencia)
 print("Cantidad de operaciones:", operaciones)
 
 #ME DI CUENTA QUEE NO LO SUBI, MIL DISCULPAS
+
+# Martu: No hay problema!! Muy bien resuelto :)
