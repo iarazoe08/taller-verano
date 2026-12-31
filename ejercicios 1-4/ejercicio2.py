@@ -35,3 +35,5 @@ perro1.alimentar(2)
 print("Hambre:", perro1.hambre)
 perro1.alimentar(5)
 print("Hambre:", perro1.hambre)
+
+#No se si esta bien pero lo segui con el primero asi tenia mas sentido 
