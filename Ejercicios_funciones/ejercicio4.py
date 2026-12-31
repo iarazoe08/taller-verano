@@ -33,3 +33,5 @@ def formato_correcto(cadena):
 print(formato_correcto("esto es ejemplo"))
 print(formato_correcto("esto es ejemplo..."))
 print(formato_correcto(""))
+
+# Martu: Perfecto!

@@ -40,3 +40,5 @@ def mas_cercano(conjunto, numero):
 
 
 print(mas_cercano({4, 6, 12, 15, 22}, 1111))
+
+# Martu: Mucho mejor!!!
