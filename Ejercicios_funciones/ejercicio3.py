@@ -24,3 +24,19 @@ print(mas_cercano({4, 6, 12, 15, 22}, 1111))
 
 # Martu: Muy bien!! Yo creo que podrías usar abs() para simplificar el cálculo de la diferencia y también definir las variables
 # cercano y menor_dif antes del bucle para simplificar el código... :)
+
+
+def mas_cercano(conjunto, numero):
+    lista = list(conjunto)
+    cercano = lista[0]
+    menor_dif = abs(lista[0] - numero)
+
+    for n in lista:
+        diferencia = abs(n - numero)
+        if diferencia < menor_dif:
+            menor_dif = diferencia
+            cercano = n
+    return cercano
+
+
+print(mas_cercano({4, 6, 12, 15, 22}, 1111))
