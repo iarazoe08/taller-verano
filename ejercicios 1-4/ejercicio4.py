@@ -38,3 +38,5 @@ print(r1.fuerza)      # 2
 print(r2.vivo)        # False
 
 #feliz año nuevo
+
+# Martu: Muy bien!! Como TODO (bonus) manejá los casos en los que ambos robots tienen la misma fuerza. Feliz año!!!! :)

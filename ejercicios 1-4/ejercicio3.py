@@ -20,3 +20,5 @@ class Circulo:
 c1 = Circulo(5)
 print("Área:", c1.area())
 print("Perímetro:", c1.perimetro())
+
+# Martu: Perfecto!

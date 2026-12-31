@@ -25,3 +25,5 @@ perro1 = Perro("Blanco", "Maki", "Dogo")
 perro1.mostrar()
 perro1.felizCumple()
 print("Edad después del cumple:", perro1.edad)
+
+# Martu: Perfecto!

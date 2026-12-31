@@ -33,7 +33,9 @@ perro1 = Perro("Marrón", "Lisa", "Pastor Alemán")
 perro1.mostrar()
 perro1.alimentar(2)
 print("Hambre:", perro1.hambre)
-perro1.alimentar(5)
+perro1.alimentar(15)
 print("Hambre:", perro1.hambre)
 
 #No se si esta bien pero lo segui con el primero asi tenia mas sentido 
+
+# Martu: Así está perfecto!! Este ejercicio es una continuación del anterior! :)
