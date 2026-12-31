@@ -29,7 +29,7 @@ class Perro:
 
 
 # Prueba
-perro1 = Perro("Marrón", "Lisa", "Pastor Alemán")
+perro1 = Perro("Marrón", "Lisa", "Pastor Alemán")  
 perro1.mostrar()
 perro1.alimentar(2)
 print("Hambre:", perro1.hambre)
