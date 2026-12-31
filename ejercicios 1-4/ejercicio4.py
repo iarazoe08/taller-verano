@@ -39,4 +39,4 @@ print(r2.vivo)        # False
 
 #feliz año nuevo
 
-# Martu: Muy bien!! Como TODO (bonus) manejá los casos en los que ambos robots tienen la misma fuerza. Feliz año!!!! :)
+# Martu: Muy bien!! Como TODO disminuí también la fuerza del robot que recibe el método luchar en caso de perder. Feliz año!!!! :)
